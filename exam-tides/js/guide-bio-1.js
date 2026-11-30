@@ -78,8 +78,8 @@ Each redox pair (couple) has a **standard reduction potential (E°')**, measured
 | CO2 / CH4 | −0.24 | Acceptor in methanogenesis |
 | SO4 2- / H2S | −0.22 | Acceptor in sulfate reduction |
 | Fumarate / succinate | +0.03 | Organic acceptor |
-| NO3- / NO2- | +0.42 | Acceptor in nitrate reduction |
 | Fe3+ / Fe2+ | about +0.2 at pH 7 (+0.77 in strong acid) | Acceptor in iron reduction |
+| NO3- / NO2- | +0.42 | Acceptor in nitrate reduction |
 | ½ O2 / H2O | +0.82 | Best common acceptor |
 
 !dia stack: Strong donors ~ H2, NADH: most negative E°' | Methanogenesis, sulfate reduction ~ little energy | Nitrate, iron, manganese reduction ~ more energy | Oxygen ~ most positive E°': most energy ::cap **Draw this.** The electron tower: electrons "fall" from top to bottom; the further they fall, the more energy is released.
@@ -93,7 +93,7 @@ Electrons cannot float freely in the cell; they are carried by **coenzymes**.
 !dia flow: Electron donor ~ e.g. glucose | NAD+ picks up electrons → NADH | Electron transport chain | Final electron acceptor ~ e.g. O2 → H2O | Energy stored as ATP ::cap How NAD links catabolism to ATP production.
 
 !mem [Points to remember] Oxidation = loss of electrons; reduction = gain. Negative E°' = good donor; positive E°' = good acceptor; O2 (+0.82 V) gives most energy. NAD+ + 2e- + 2H+ → NADH + H+; NADH carries electrons to the electron transport chain.
-!note OIL RIG is a well-known memory aid: Oxidation Is Loss, Reduction Is Gain (of electrons).
+!tip [Standard memory aid] OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons).
 !q Which is the better electron acceptor, sulfate or oxygen, and why? :: Oxygen, because its reduction potential (+0.82 V) is much more positive than sulfate (−0.22 V), so transferring electrons to O2 releases more energy.
 !q What does NAD+ become after accepting electrons? :: NADH (reduced form), which carries the electrons to the electron transport chain.
 !write Definitions of oxidation and reduction → donor and acceptor with example → reduction potential and ΔG°' = −nFΔE°' → electron tower table/diagram → NAD+/NADH as carrier (equation) → NADP and FAD → conclusion.
@@ -291,7 +291,7 @@ String.raw`
 @one Besides breaking down organic compounds, microbes can obtain energy from light (phototrophy) or from oxidising inorganic chemicals such as ammonia, sulfide, ferrous iron and hydrogen (chemolithotrophy); most of these organisms fix CO2 for carbon.
 
 ## Nutritional classification
-| Energy source | Electron (carbon) source | Type | Example |
+| Energy source | Carbon source | Type | Example |
 | Light | CO2 | Photoautotroph | Cyanobacteria, algae |
 | Light | Organic carbon | Photoheterotroph | Purple non-sulfur bacteria |
 | Inorganic chemicals | CO2 | Chemolithoautotroph | Nitrosomonas, Acidithiobacillus |
@@ -351,7 +351,7 @@ In nature, acceptors are used in order of the energy they give: **O2 → NO3- �
 - **DNRA**: nitrate is reduced to **ammonium** (NH4+), keeping nitrogen in the system.
 
 ## 2. Sulfate reduction
-SO4 2- + 8e- + 8H+ → **H2S** + 2H2O + 2OH-. Organisms: *Desulfovibrio*, *Desulfobacter* (strict anaerobes). Causes rotten-egg smell, **corrosion of iron pipes** and sewers; used to precipitate metals as sulfides in acid mine drainage treatment.
+SO4 2- + 8e- + 10H+ → **H2S** + 4H2O. Organisms: *Desulfovibrio*, *Desulfobacter* (strict anaerobes). Causes rotten-egg smell, **corrosion of iron pipes** and sewers; used to precipitate metals as sulfides in acid mine drainage treatment.
 
 ## 3. Acetogenesis
 Homoacetogenic bacteria (for example *Acetobacterium*, *Clostridium aceticum*) use **CO2 as acceptor** and **H2 as donor** to form **acetate**, via the **acetyl-CoA (Wood–Ljungdahl) pathway**:

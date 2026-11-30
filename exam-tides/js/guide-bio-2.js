@@ -238,7 +238,7 @@ Movement of genes **between cells that are not parent and offspring**, often bet
 !dia cols: Transformation: Uptake of free (naked) DNA from the environment | Cell must be competent | Griffith 1928 || Transduction: DNA carried by a bacteriophage (virus) | Generalized or specialized | Zinder and Lederberg 1952 || Conjugation: Direct cell-to-cell transfer through a pilus | Needs a plasmid such as F plasmid | Lederberg and Tatum 1946 ::cap **Draw this.** Three routes of horizontal gene transfer.
 1. **Transformation** -- a **competent** cell takes up **free DNA** released by dead cells and incorporates it into its chromosome by recombination. First shown by **Griffith (1928)** with *Streptococcus pneumoniae*. Examples: *Bacillus*, *Streptococcus*, *Neisseria*.
 2. **Transduction** -- a **bacteriophage** accidentally packages bacterial DNA and injects it into a new host.
-- **Generalized transduction** -- any part of the host DNA can be transferred (lytic phages, for example P22).
+- **Generalized transduction** -- any part of the host DNA can be transferred, because the phage packages host DNA by mistake during the lytic cycle (for example phages P1 and P22).
 - **Specialized transduction** -- only genes next to the prophage insertion site are transferred (temperate phages, for example lambda).
 3. **Conjugation** -- DNA (usually a **plasmid**) is transferred through a **sex pilus** from a **donor (F+)** to a **recipient (F−)** cell in direct contact. **Hfr** strains can transfer chromosomal genes. Plasmids often carry **antibiotic resistance** genes.
 
@@ -257,7 +257,7 @@ Movement of genes **between cells that are not parent and offspring**, often bet
 
 !mem [Points to remember] Vertical = parent to offspring by semi-conservative replication. Horizontal = transformation (free DNA, competence, Griffith), transduction (phage; generalized or specialized), conjugation (pilus, F plasmid, contact). HGT spreads antibiotic resistance and degradation genes.
 !q Which mode of gene transfer needs cell-to-cell contact? :: Conjugation, through a sex pilus.
-!q What is the difference between generalized and specialized transduction? :: Generalized can transfer any part of the host genome (lytic phage packaging error); specialized transfers only genes next to the prophage site (temperate phage excision error).
+!q What is the difference between generalized and specialized transduction? :: Generalized can transfer any part of the host genome (host DNA packaged by mistake); specialized transfers only genes next to the prophage insertion site (faulty excision of the prophage).
 !note The syllabus lists "replication, transformation, transduction". Always add **conjugation** as the third horizontal mechanism: examiners expect all three.
 !write Define VGT and HGT → replication (semi-conservative, enzymes) → three HGT mechanisms with diagram and examples → comparison table → environmental importance → conclusion.
 `,
