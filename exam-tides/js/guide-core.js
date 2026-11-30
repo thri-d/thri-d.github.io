@@ -43,7 +43,7 @@ function cycle(items, center) {
   return `<svg viewBox="0 0 ${W} ${H.toFixed(0)}" role="img" aria-label="${esc(items.join(", "))}">${s}</svg>`;
 }
 function hub(center, items) {
-  const n = items.length, W = 380, bw = 120, MX = 15;
+  const n = items.length, W = n > 6 ? 420 : 380, bw = 120, MX = 15;
   const hs = items.map(x => boxH(x, MX)), bhMax = Math.max(...hs);
   const R = n > 6 ? 134 : n === 6 ? 126 : n === 5 ? 132 : 112, ry = R * (n > 4 ? 0.9 : 0.95), H = 2 * ry + bhMax + 20, cx = W / 2, cy = H / 2;
   let s = "", boxes = "";
@@ -212,7 +212,7 @@ root.innerHTML = `
   </header>
   ${UNITS.map(([u, name, sub]) => { const list = byUnit(u); return `
   <section class="gd-unit" id="u${u}"><small>Unit ${u} · <span data-ucount="${u}"></span></small><h2>${name}</h2><p>${sub}</p></section>
-  ${list.length ? `<ol class="gd-toc">${list.map((p, k) => `<li data-id="${p.meta.id}" class="${learned[p.meta.id] ? "learned" : ""}"><a href="#g-${p.meta.id}"><span>${u}.${k + 1}</span><span>${inl(p.meta.title)}</span><span class="ok"></span></a></li>`).join("")}</ol>${list.map(card).join("")}` : `<div class="gd-wait">This unit's answers are being added and will appear here shortly.</div>`}`; }).join("")}`;
+  ${list.length ? `<ol class="gd-toc">${list.map((p, k) => `<li data-id="${p.meta.id}" class="${learned[p.meta.id] ? "learned" : ""}"><a href="#g-${p.meta.id}"><span>${u}.${k + 1}</span><span>${inl(p.meta.title)}</span><span class="ok"></span></a></li>`).join("")}</ol>${list.map(card).join("")}` : `<div class="gd-wait">${CFG.waitText || "This unit's answers are being added and will appear here shortly."}</div>`}`; }).join("")}`;
 
 function paintProgress() {
   UNITS.forEach(([u]) => { const l = byUnit(u), d = l.filter(p => learned[p.meta.id]).length;
