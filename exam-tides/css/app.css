@@ -824,3 +824,13 @@ html,body{overflow-x:clip}
 .vz-chain li + li::after{content:"";position:absolute;left:10.5px;top:-6px;height:12px;border-left:1.5px solid var(--line-strong)}
 :root[data-theme="night"] .vz-chain li::before{color:var(--tide)}
 .planlink + .planlink{margin-left:8px}
+.guidecta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 4px;padding:16px 18px;border-radius:18px;background:var(--ink);color:var(--bg);text-decoration:none}
+:root[data-theme="night"] .guidecta{background:var(--tide);color:#04171b}
+.guidecta span{display:grid;gap:2px}
+.guidecta small{font-size:13px;opacity:.75;font-weight:600}
+.guidecta b{font-size:18px}
+.guidecta .ic{width:22px;height:22px;flex:none}
+.outline.linked b::before{content:none}
+.outline.linked li{padding:0}
+.outline.linked a{display:block;padding:12px 0;color:inherit;text-decoration:none}
+.outline.linked a:hover b{color:var(--tide-deep)}

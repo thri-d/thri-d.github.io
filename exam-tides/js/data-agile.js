@@ -280,7 +280,7 @@ last: [
 
 /* Applied Environmental Biology — Open Elective II. Content in preparation. */
 DATA.bio = {
-name: "Applied Environmental Biology", short: "Bio", code: "Open Elective II", mark: "leaf", soon: true,
+name: "Applied Environmental Biology", short: "Bio", code: "Open Elective II", mark: "leaf", soon: true, guide: "bio-guide.html",
 outline: [
 ["Microbial energetics and diversity", "Stoichiometry and bioenergetics, oxidation-reduction, NAD, energy-rich compounds and energy storage, mathematics of microbial growth, glycolysis, citric acid cycle, catabolic alternatives: phototrophy, chemolithotrophy, anaerobic respiration (nitrate and sulfate reduction, acetogenesis, methanogenesis, metal, chlorate and organic electron acceptors)."],
 ["Microbial ecosystems", "Populations, guilds and communities; environments and microenvironments; microbial growth on surfaces; environmental effects on growth; environmental genomics and microbial ecology; genetic exchange: horizontal and vertical gene transfer (replication, transformation, transduction); applications of environmental microbes."],

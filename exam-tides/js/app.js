@@ -128,13 +128,13 @@ window.addEventListener("hashchange", () => { view = parseHash(); render(true); 
 let gid = 0;
 function gauge(s) {
   const D = DATA[s], soon = !!D.soon, c = soon ? { pct: 0 } : counts(s), id = "g" + (++gid), h = 150, lvl = soon ? 0 : c.pct / 100;
-  return `<button class="gauge${soon ? " soon" : ""}${S.paper === s ? " next" : ""}" data-open="${s}" aria-label="${esc(D.name)}: ${soon ? "coming soon" : c.pct + " percent ready"}">
+  return `<button class="gauge${soon ? " soon" : ""}${S.paper === s ? " next" : ""}" data-open="${s}" aria-label="${esc(D.name)}: ${soon ? (D.guide ? "complete answers" : "coming soon") : c.pct + " percent ready"}">
     <svg viewBox="0 0 64 166"><defs><clipPath id="${id}"><rect x="14" y="6" width="36" height="${h}" rx="18"/></clipPath></defs>
       <rect x="14" y="6" width="36" height="${h}" rx="18" class="g-tube"/>
       <g clip-path="url(#${id})"><g class="g-water" data-lvl="${lvl}" style="transform:translateY(${h}px)"><rect x="0" y="10" width="64" height="${h + 10}"/><path class="g-wave" d="M0 10 q8 -7 16 0 t16 0 t16 0 t16 0 t16 0 v8 h-80z"/></g></g>
       ${[0.25, 0.5, 0.75].map(t => `<line x1="50" x2="56" y1="${6 + h * (1 - t)}" y2="${6 + h * (1 - t)}" class="g-tick"/>`).join("")}
     </svg>
-    <span class="gauge-name">${D.short}</span><span class="gauge-pct">${soon ? "soon" : c.pct + "%"}</span></button>`;
+    <span class="gauge-name">${D.short}</span><span class="gauge-pct">${soon ? (D.guide ? "answers" : "soon") : c.pct + "%"}</span></button>`;
 }
 function riseGauges() { requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll(".g-water[data-lvl]").forEach(g => { g.style.transform = `translateY(${150 * (1 - +g.dataset.lvl)}px)`; }))); }
 
@@ -165,6 +165,9 @@ function home() {
 /* ---------- subject ---------- */
 function subjectHTML() {
   const s = view.s, D = DATA[s];
+  if (D.soon && D.guide) return `<div class="page"><header class="subhead">${emblem(D.mark)}<div class="grow"><h1>${esc(D.name)}</h1><div class="meta">${esc(D.code)}, complete exam answers</div></div></header>
+    <a class="guidecta" href="${D.guide}"><span><small>Every syllabus topic, written as an exam answer with diagrams</small><b>Open the complete answers</b></span>${I.right}</a>
+    <ol class="outline linked">${D.outline.map(([t, d], k) => `<li><a href="${D.guide}#u${k + 1}"><b>Unit ${k + 1}: ${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol></div>`;
   if (D.soon) return `<div class="page"><header class="subhead">${emblem(D.mark)}<div class="grow"><h1>${esc(D.name)}</h1><div class="meta">${esc(D.code)}, coming soon</div></div></header>
     <ol class="outline">${D.outline.map(([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join("")}</ol></div>`;
   const c = counts(s);
